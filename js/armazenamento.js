@@ -21,10 +21,12 @@ function carregar(chave, defeito) {
 // escrita voltar a correr bem. Quem avisa é a interface (quandoFalharGravacao).
 let avisarFalha = () => {};
 let falhou = false;
+let apagado = false; // depois de apagarTudo() nada volta a ser gravado até recarregar
 export const quandoFalharGravacao = fn => { avisarFalha = fn; };
 
 // Escreve (ou apaga, com texto null) uma chave crua do localStorage.
 export function escrever(chave, texto) {
+  if (apagado) return true;
   try {
     if (texto == null) localStorage.removeItem(chave);
     else localStorage.setItem(chave, texto);
@@ -87,6 +89,32 @@ export function dataLocalISO(d = new Date()) {
   return d.getFullYear() + '-' +
     String(d.getMonth() + 1).padStart(2, '0') + '-' +
     String(d.getDate()).padStart(2, '0');
+}
+
+// ---------------------------------------------------------------- apagar ----
+
+const chavesPapaya = () => {
+  const ks = [];
+  for (let i = 0; i < localStorage.length; i++) {
+    const k = localStorage.key(i);
+    if (k && k.startsWith(PREFIXO)) ks.push(k);
+  }
+  return ks;
+};
+
+// Apaga tudo o que a Papaya guardou neste dispositivo: os dados do backup e
+// também o que vive fora dele (temporizador, sono a decorrer, tema, gavetas).
+// A partir daqui escrever() não grava mais nada, para que o estado em memória
+// não ressuscite o que se apagou; quem chama recarrega a app logo a seguir.
+// Devolve false se alguma chave não saiu.
+export function apagarTudo() {
+  apagado = true;
+  try {
+    for (const k of chavesPapaya()) localStorage.removeItem(k);
+    return chavesPapaya().length === 0;
+  } catch {
+    return false;
+  }
 }
 
 // ---------------------------------------------------------------- export ----

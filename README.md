@@ -210,6 +210,10 @@ O backup vai na **versão 4**, que acrescentou o registo diário (os sonos). A v
 
 ⚠ **Privacidade.** As surpresas do casal — incluindo as que forem escritas de raiz — viajam dentro do JSON exportado. É o que se quer (é assim que os dois pais partilham a mesma lista), mas o ficheiro costuma passar por email ou WhatsApp, onde fica guardado noutro sítio qualquer. Vale a pena ter isso presente antes de o enviar, e apagar a mensagem depois de importar do outro lado.
 
+### Apagar todos os dados
+
+Definições → **Apagar todos os dados** (no fundo da folha) tira deste dispositivo todas as chaves `papaya.*`: as do backup e também o temporizador, o sono a decorrer, o tema e as gavetas. Para o temporizador, fecha a notificação da mamada que esteja à vista e recarrega a app, que volta ao estado de acabada de instalar. A folha explica o limite: os ficheiros já exportados e os dados do outro telemóvel não são apagados. Depois de apagar, `escrever()` (em `armazenamento.js`) deixa de gravar até a app recarregar, para que o estado em memória não volte a pôr no disco o que se apagou. Teste: o fim de `tests/validar-backup.mjs`.
+
 ## Apps das lojas (Android e iOS)
 
 A mesma app web vai dentro de uma app nativa feita com **Capacitor 8.5.3** (versões exatas em `package.json`). Nada disto é preciso para o site: o GitHub Pages continua a servir a PWA da raiz.

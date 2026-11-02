@@ -7,7 +7,7 @@
 
 import {
   estado, uid, guardarDefinicoes, guardarTarefas, podarConclusoes, podarChama, podarRegistos,
-  exportarBackup, validarBackup, aplicarBackup, quandoFalharGravacao
+  exportarBackup, validarBackup, aplicarBackup, quandoFalharGravacao, apagarTudo
 } from './armazenamento.js';
 import { carregarGuia, capitulos, grupos, htmlCapitulo, seccoesDoCapitulo } from './conteudo.js';
 import { construirIndice, ligarPesquisa } from './pesquisa.js';
@@ -15,7 +15,7 @@ import { renderHoje, textoIdade, idadeEmMeses } from './idade.js';
 import { renderTarefas, CORES_MEMBRO } from './tarefas.js';
 import { renderMontessori } from './montessori.js';
 import { renderChama } from './chama.js';
-import { iniciarTemporizador } from './temporizador.js';
+import { iniciarTemporizador, pararTemporizador } from './temporizador.js';
 import { renderSono, iniciarSono, atualizarFaixaSono } from './sono.js';
 import { $, escaparHtml, icone, abrirFolha, fecharFolha, acoesFolha } from './ui.js';
 
@@ -244,7 +244,8 @@ function folhaDefinicoes() {
       <button type="button" id="defExportar">Exportar</button>
       <button type="button" id="defImportar">Importar</button>
     </div>
-    ${acoesFolha('Guardar')}`);
+    ${acoesFolha('Guardar')}
+    <button type="button" class="botao-apagar" id="defApagar">Apagar todos os dados</button>`);
 
   renderMembros();
   // O tema muda logo ao toque (não espera pelo Guardar): vê-se o efeito na hora.
@@ -258,6 +259,7 @@ function folhaDefinicoes() {
   $('#defNovoMembro').onclick = folhaMembro;
   $('#defExportar').onclick = exportarBackup;
   $('#defImportar').onclick = escolherFicheiroImport;
+  $('#defApagar').onclick = folhaApagar;
   $('#folhaGuardar').onclick = () => {
     d.nomeCrianca = $('#defNome').value.trim();
     d.dataNascimento = $('#defNascimento').value;
@@ -314,6 +316,31 @@ function folhaMembro() {
     folhaDefinicoes(); // volta às definições, já com o membro na lista
   };
   $('#folhaCancelar').onclick = folhaDefinicoes;
+}
+
+// ---------------------------------------------------------- apagar tudo ----
+
+function folhaApagar() {
+  abrirFolha(`<h2>Apagar todos os dados</h2>
+    <p>Sai deste dispositivo tudo o que a Papaya guardou: a criança, a família, as tarefas,
+    os lembretes, o Calor da chama, os registos do sono, o temporizador e as preferências.
+    A app volta ao início, como acabada de instalar. Não se pode desfazer.</p>
+    <div class="aviso-import">Os ficheiros que já exportaste (no telemóvel, no email, no WhatsApp)
+    e os dados do outro telemóvel não são apagados: esses apagam-se lá. Se quiseres guardar
+    uma cópia, exporta antes.</div>
+    <div class="acoes">
+      <button type="button" class="botao-cancelar" id="apgCancelar">Cancelar</button>
+      <button type="button" class="botao-cancelar" id="apgExportar">Exportar primeiro</button>
+    </div>
+    <button type="button" class="botao-apagar" id="apgConfirmar">Apagar tudo</button>`);
+  $('#apgCancelar').onclick = folhaDefinicoes;
+  $('#apgExportar').onclick = exportarBackup;
+  $('#apgConfirmar').onclick = () => {
+    pararTemporizador();
+    if (!apagarTudo()) alert('Não foi possível apagar tudo: o armazenamento do navegador ' +
+      'recusou. Fecha a app e tenta outra vez.');
+    location.replace(location.pathname); // recarrega no Hoje, sem nada em memória
+  };
 }
 
 // ------------------------------------------------------------- importação ---

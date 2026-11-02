@@ -12,10 +12,13 @@ globalThis.localStorage = {
     if (bloqueado || falharEscrita-- === 0) throw new DOMException('cheio', 'QuotaExceededError');
     disco.set(k, String(v));
   },
-  removeItem: k => disco.delete(k)
+  removeItem: k => disco.delete(k),
+  key: i => [...disco.keys()][i] ?? null,
+  get length() { return disco.size; }
 };
 const {
-  estado, validarBackup, aplicarBackup, guardarTarefas, quandoFalharGravacao
+  estado, validarBackup, aplicarBackup, guardarTarefas, guardarRegistos, quandoFalharGravacao,
+  escrever, apagarTudo
 } = await import('../js/armazenamento.js');
 
 const agora = Date.now();
@@ -160,4 +163,20 @@ assert.equal(aplicarBackup(validarBackup(v4()).dados, 'substituir'), false);
 assert.equal(JSON.stringify(estado), emMemoria);
 bloqueado = false;
 
-console.log(`OK: backups v1 a v4 aceites; ${recusados} ficheiros adulterados recusados sem mexer no estado; substituir e fundir; importação tudo-ou-nada com memória cheia; aviso de falha de gravação.`);
+// Apagar tudo: saem todas as chaves papaya.* (também as de fora do backup),
+// ficam as de outras apps, e o estado em memória já não volta a ser gravado.
+assert(aplicarBackup(validarBackup(v4()).dados, 'substituir'));
+for (const [k, v] of [['papaya.temporizador', '{"inicioMs":1,"duracaoMin":180}'],
+  ['papaya.sonoEmCurso', '{"inicio":1}'], ['papaya.tema', 'escuro'], ['papaya.gavetas', '{}'],
+  ['outra.app', 'fica']]) disco.set(k, v);
+assert.equal(apagarTudo(), true);
+assert.deepEqual([...disco.keys()], ['outra.app'], 'Ficou uma chave da Papaya');
+assert.equal(guardarTarefas(), true);
+assert.equal(guardarRegistos(), true);
+escrever('papaya.sonoEmCurso', '{"inicio":2}');
+assert.deepEqual([...disco.keys()], ['outra.app'], 'O estado em memória ressuscitou dados apagados');
+bloqueado = true;
+assert.equal(apagarTudo(), true, 'Apagar não depende de conseguir escrever');
+bloqueado = false;
+
+console.log(`OK: backups v1 a v4 aceites; ${recusados} ficheiros adulterados recusados sem mexer no estado; substituir e fundir; importação tudo-ou-nada com memória cheia; aviso de falha de gravação; apagar tudo.`);
