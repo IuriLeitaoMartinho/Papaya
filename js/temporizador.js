@@ -11,6 +11,7 @@
 // a faixa fica em alerta e avisa com vibração e (se autorizada) uma notificação.
 
 import { $, icone, abrirFolha, fecharFolha } from './ui.js';
+import { escrever } from './armazenamento.js';
 
 const CHAVE = 'papaya.temporizador';
 
@@ -18,14 +19,12 @@ const CHAVE = 'papaya.temporizador';
 function carregar() {
   try { return JSON.parse(localStorage.getItem(CHAVE)); } catch { return null; }
 }
-function guardar(t) {
-  if (t) localStorage.setItem(CHAVE, JSON.stringify(t));
-  else localStorage.removeItem(CHAVE);
-}
+const guardar = t => escrever(CHAVE, t ? JSON.stringify(t) : null);
 
 let temporizador = carregar();
 let intervalo = null;
 let avisado = false; // já disparou o aviso de "terminado" nesta sessão?
+let notificacao = null; // a notificação mostrada, para a fechar ao parar
 
 const fab = () => $('#fabMamada');
 const fimMs = () => temporizador.inicioMs + temporizador.duracaoMin * 60000;
@@ -111,7 +110,7 @@ function avisar() {
     const corpo = temporizador.ml
       ? `Última mamada: ${temporizador.ml} ml. Está na hora da próxima.`
       : 'Está na hora da próxima mamada.';
-    try { new Notification('Hora da mamada', { body: corpo, tag: 'papaya-mamada' }); } catch {}
+    try { notificacao = new Notification('Hora da mamada', { body: corpo, tag: 'papaya-mamada' }); } catch {}
   }
 }
 
@@ -203,13 +202,17 @@ function folhaTerminado() {
   $('#tmpParar').onclick = () => { limpar(); fecharFolha(); };
 }
 
+// Para o temporizador e fecha a notificação que ainda esteja à vista.
 function limpar() {
   temporizador = null;
   guardar(null);
   avisado = false;
   pararIntervalo();
+  if (notificacao) { notificacao.close(); notificacao = null; }
+  if (navigator.vibrate) navigator.vibrate(0);
   atualizarFab();
 }
+export const pararTemporizador = limpar; // usado ao apagar todos os dados
 
 // --------------------------------------------------------------- arranque ---
 
