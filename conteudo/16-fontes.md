@@ -16,6 +16,22 @@ A primeira passagem conferiu preparação e conservação de fórmula, sono segu
 - **Licença parental:** Código do Trabalho consolidado, artigos 40.º–43.º, em diariodarepublica.pt; gov.pt, *Licenças de parentalidade*. Há diferenças de redação sobre os dias facultativos: confirma as datas concretas com o empregador e a Segurança Social.
 - **Creche Feliz:** Garantia para a Infância, *Respostas 1.ª infância*, em garantiainfancia.gov.pt, confirma a migração de serviços para o Portal e a app da Segurança Social.
 
+## Revisão pontual de 10-12-2026 (creche)
+<!-- chaves: fontes creche, portaria creche, legislação creche -->
+
+Conferiu o capítulo Creche e a secção de creche da Burocracia. Não certifica o resto do guia.
+
+- **Creche gratuita:** Portaria n.º 198/2022 (âmbito, admissão e anexo de prioridades), com as alterações das Portarias n.º 304/2022 (o que fica fora da gratuitidade) e n.º 75/2023 (irmãos da mesma entidade); Portaria n.º 305/2022 (creches aderentes, caução) e Portaria n.º 158/2024/1 (freguesias); Segurança Social, página *Creche Feliz – Rede de Creches Gratuitas* (atualizada a 21-04-2026), para o pedido só online desde 9 de abril de 2026 e a passagem ao pré-escolar.
+- **Funcionamento da creche:** Portaria n.º 262/2011, texto consolidado com a Portaria n.º 426/2023 (grupos, pessoal, horário, documentos, seguro, fiscalização).
+- **Amas:** Decreto-Lei n.º 115/2015.
+- **Doenças e regresso à creche:** Decreto Regulamentar n.º 3/95, nos prazos transcritos pela Sociedade Portuguesa de Pediatria, *Evicção escolar* (19.º Congresso Nacional de Pediatria, 2018), que cita também a orientação técnica da Segurança Social para creches sobre medicamentos e ausências de mais de 3 dias.
+- **Infeções na creche:** Revista Portuguesa de Medicina Geral e Familiar, 2010;26:533-44.
+- **Vacinas:** DGS, *Programa Nacional de Vacinação: perguntas e respostas*.
+- **Faltas e subsídio para assistência a filho, amamentação:** Código do Trabalho, artigos 47.º a 49.º; Instituto da Segurança Social, Guia Prático *Subsídio para Assistência a Filho* (versão 1.34, junho de 2026); SNS 24, *Autodeclaração de doença*.
+- **IRS:** Código do IRS, artigos 78.º-A e 78.º-D, no Portal das Finanças.
+- **Pré-escolar:** Lei n.º 22/2025.
+- **Contactos:** Comissão Nacional de Promoção dos Direitos e Proteção das Crianças e Jovens, cndcj.gov.pt.
+
 Uma segunda passagem, no mesmo dia, conferiu os primeiros socorros e a triagem, o esquema de vacinas e de consultas, e mais alguns pontos de sono seguro, segurança e burocracia:
 
 - **Engasgamento e reanimação:** Resuscitation Council UK, *Paediatric Life Support Guidelines 2025* e algoritmo *Paediatric choking* (2025), que seguem as recomendações de 2025 do Conselho Europeu de Ressuscitação (ERC): dois polegares nas compressões do bebé, 5 insuflações iniciais, 30:2 para quem não tem formação pediátrica, 112 em alta voz desde o início. NHS, *How to stop a child from choking* (2024), para a observação médica depois do episódio. O texto do guia não substitui um curso prático.

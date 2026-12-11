@@ -30,7 +30,7 @@
 
 - **Licença parental alargada:** até **3 meses por cada progenitor**, paga a **30%** (40% se ambos gozarem os 3 meses completos; 20% se for a tempo parcial). Pode ser gozada logo a seguir à inicial **ou em qualquer altura até a criança fazer 6 anos**. Valor mínimo diário: 7,16 EUR.
 - **Licença para assistência a filho:** até 2 anos (3.º filho: 3 anos), **sem subsídio**, mas com o posto de trabalho protegido.
-- Há ainda a **dispensa para amamentação/aleitação** (2 períodos de 1 hora por dia, sem perda de remuneração, enquanto durar a amamentação — ou até aos 12 meses se for aleitação) e faltas para assistência a filho doente (30 dias/ano até aos 12 anos).
+- Há ainda a **dispensa para amamentação/aleitação** (2 períodos de 1 hora por dia, sem perda de remuneração, enquanto durar a amamentação — ou até aos 12 meses se for aleitação) e faltas para assistência a filho doente (30 dias/ano até aos 12 anos), **pagas pela Segurança Social** através do subsídio para assistência a filho (100% da remuneração de referência líquida; pede-se até 6 meses depois da falta). Pormenores no capítulo **Creche**.
 
 ## Prazos e papelada (não falhes isto)
 <!-- chaves: pedido licença, empregador, declaração conjunta, segurança social direta, recibos verdes -->

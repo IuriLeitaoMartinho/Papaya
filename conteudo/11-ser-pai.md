@@ -57,9 +57,10 @@ Notas práticas, para isto não virar mais uma fonte de stress:
 
 ## Creche, avós ou ama (tipicamente aos 4–12 meses, fim das licenças)
 
-- Inscreve cedo (em muitas zonas, ainda durante a gravidez). Visita, pergunta rácios adulto/criança, vê a sala e a higiene, confia no instinto.
+- Inscreve cedo (em muitas zonas, visita creches ainda durante a gravidez; o pedido de vaga é online, no Portal da Segurança Social). Visita, pergunta rácios adulto/criança, vê a sala e a higiene, confia no instinto.
 - O choro na adaptação é normal e quase sempre dura menos para a criança do que para os pais. Despedidas curtas, alegres e consistentes.
 - Prepara-te: o primeiro ano de creche = constipações em série (6–12/ano). É o sistema imunitário a treinar; não é falha da creche nem tua.
+- Vagas, prioridades, o que se paga, doença e faltas ao trabalho: tudo no capítulo **Creche**.
 
 ## Notas minhas
 

@@ -70,7 +70,7 @@ await Promise.all(espera.splice(0));
 ouvintes.activate(evento('activate'));
 await Promise.all(espera.splice(0));
 assert.deepEqual([...lojas.keys()].sort(), ['outra-biblioteca', VERSAO].sort());
-assert.equal(lojas.get(VERSAO).size, 39);
+assert.equal(lojas.get(VERSAO).size, 40);
 
 const APP = BASE + 'js/app.js';
 const original = await guardado(APP);
@@ -111,5 +111,5 @@ assert.equal(await pedir('https://fundingchoicesmessages.google.com/i/pub'), und
 assert.equal(await pedir(APP, 'POST'), undefined);
 assert.equal(lojas.get(VERSAO).size, antes);
 
-console.log(`OK: ${VERSAO} com 39 recursos; 404/500/503 e rede em baixo servem a cópia boa; ` +
+console.log(`OK: ${VERSAO} com 40 recursos; 404/500/503 e rede em baixo servem a cópia boa; ` +
   'só respostas 200 da lista entram na cache; outros domínios e POST ficam de fora.');

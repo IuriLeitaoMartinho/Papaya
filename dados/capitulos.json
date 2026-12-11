@@ -16,7 +16,8 @@
     "13-licenca-parental.md",
     "14-burocracia.md",
     "15-esterilizacao.md",
-    "16-fontes.md"
+    "16-fontes.md",
+    "17-creche.md"
   ],
   "_ajuda_grupos": "Como os capítulos aparecem agrupados na lista do Guia. Cada grupo tem um 'titulo' e a lista dos ficheiros. Um capítulo que não esteja em nenhum grupo aparece no fim, em 'Outros' — nada se perde. O número de cada capítulo continua a vir da ordem da lista 'capitulos' (a mesma do PDF). 'urgente': true destaca o grupo.",
   "grupos": [
@@ -57,7 +58,8 @@
       "capitulos": [
         "11-ser-pai.md",
         "13-licenca-parental.md",
-        "14-burocracia.md"
+        "14-burocracia.md",
+        "17-creche.md"
       ]
     },
     {

@@ -13,7 +13,7 @@ globalThis.fetch = async caminho => {
 const { carregarGuia, capitulos, markdownParaHtml, slug } = await import('../js/conteudo.js');
 const { construirIndice, ligarPesquisa } = await import('../js/pesquisa.js');
 await carregarGuia();
-assert.equal(capitulos.length, 16);
+assert.equal(capitulos.length, 17);
 for (const c of capitulos) {
   assert(c.seccoes.some(s => s.chaves), `Sem palavras-chave: ${c.id}`);
   const html = markdownParaHtml(c.linhas);
@@ -45,6 +45,9 @@ const casos = [
   ['pn20', '09-vacinas-consultas/programa-nacional'],
   ['dias pai', '13-licenca-parental/o-essencial'],
   ['creche gratuita', '14-burocracia/6-creche'],
+  ['filho doente faltar', '17-creche/faltar-ao-trabalho'],
+  ['varicela creche', '17-creche/quando-o-bebe-fica'],
+  ['prioridades creche', '17-creche/quem-entra-primeiro'],
 ];
 for (const [q, destino] of casos) {
   campo.value = q;

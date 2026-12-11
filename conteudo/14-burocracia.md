@@ -1,6 +1,6 @@
 # Burocracia ao nascer (Portugal)
 
-> Tudo o que o Estado precisa de ti nas primeiras semanas, por ordem de urgência. **Revisão pontual: 13-10-2026**, para a Creche Feliz (fonte: Garantia para a Infância) e as deduções de IRS por dependente (fonte: Portal das Finanças). Os restantes prazos e valores mantêm a revisão anterior, de julho de 2026: confirma-os nos serviços oficiais. A licença parental tem capítulo próprio.
+> Tudo o que o Estado precisa de ti nas primeiras semanas, por ordem de urgência. **Revisão pontual: 13-10-2026**, para a Creche Feliz (fonte: Garantia para a Infância) e as deduções de IRS por dependente (fonte: Portal das Finanças); **creche revista de novo a 10-12-2026** (portarias da gratuitidade e página Creche Feliz da Segurança Social). Os restantes prazos e valores mantêm a revisão anterior, de julho de 2026: confirma-os nos serviços oficiais. A licença parental tem capítulo próprio.
 
 ## Checklist rápida por prazo
 <!-- chaves: papelada bebé, documentos nascimento, prazos, checklist -->
@@ -63,11 +63,12 @@ Tudo se trata na **Segurança Social Direta** (seg-social.pt). Se ainda não ten
 ## 6. Creche
 <!-- chaves: creche feliz, creche gratuita, vaga creche, inscrição creche, app segurança social -->
 
-O programa **Creche Feliz** garante creche **gratuita** para crianças **nascidas a partir de 1 de setembro de 2021**, sem condição de rendimentos: nas creches e creches familiares da rede social e solidária, nas amas da Segurança Social e, quando não há vaga nessa rede, nas creches privadas que aderiram à Bolsa de Creches. A gratuitidade dura os anos em que a criança frequentar a creche.
+O programa **Creche Feliz** garante creche **gratuita** para crianças **nascidas a partir de 1 de setembro de 2021** (hoje, todas as crianças em idade de creche), sem condição de rendimentos, **desde que haja vaga** numa creche abrangida: nas creches e creches familiares da rede social e solidária, nas amas da Segurança Social e, quando não há vaga nessa rede nas freguesias onde moras ou trabalhas (ou vizinhas), nas creches privadas que aderiram à Bolsa de Creches. A gratuitidade dura os anos em que a criança frequentar a creche, até aos 3 anos. Fraldas, fardas, transporte e atividades facultativas não estão incluídos.
 
-- Os pedidos fazem-se **online, no Portal ou na app da Segurança Social** (a antiga app Creche Feliz foi descontinuada em maio de 2026). É lá que se pesquisam vagas e se fazem os pedidos.
-- Há **ordem de prioridades** definida por portaria (crianças já na creche, deficiência, irmãos na mesma creche, beneficiários da Garantia para a Infância ou dos primeiros escalões do abono, famílias monoparentais ou numerosas, morar ou trabalhar na zona).
-- **Inscreve-te muito cedo** — em muitas zonas as vagas esgotam com meses de antecedência. Não é raro inscrever ainda durante a gravidez.
+- Desde **9 de abril de 2026**, os pedidos fazem-se **só online, no Portal da Segurança Social** (Segurança Social Direta) ou na app da Segurança Social; a antiga app Creche Feliz foi descontinuada em maio de 2026. É lá que se pesquisam vagas e se fazem os pedidos.
+- Há **ordem de prioridades** definida por portaria: crianças já na creche, deficiência, filhos de pais estudantes menores ou de cuidador informal e crianças em acolhimento, irmãos numa resposta **da mesma entidade**, beneficiários da Garantia para a Infância ou dos primeiros escalões do abono, famílias monoparentais ou numerosas, e morar ou trabalhar na zona (morar conta antes de trabalhar).
+- **Inscreve-te muito cedo** — em muitas zonas as vagas esgotam com meses de antecedência. Com o sistema presencial era comum inscrever ainda durante a gravidez; com o pedido só online não confirmámos que o portal aceite um bebé por nascer. Visita creches na gravidez e faz o pedido logo que o bebé tenha os documentos.
+- Tudo sobre a creche (prioridades completas, o que se paga, escolher, doença, faltas ao trabalho e IRS) está no capítulo **Creche**.
 
 ## 7. Outras coisas que vale a pena tratar
 <!-- chaves: seguro saúde bebé, ADSE, tutela, testamento -->

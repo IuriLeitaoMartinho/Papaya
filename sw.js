@@ -3,7 +3,7 @@
 // IMPORTANTE: sempre que alterares conteúdo (.md), dados (.json) ou código,
 // incrementa a VERSAO abaixo. É isso que faz os telemóveis que já têm a app
 // instalada irem buscar a versão nova.
-const VERSAO = 'papaya-v25';
+const VERSAO = 'papaya-v26';
 
 const ASSETS = [
   './',
@@ -44,7 +44,8 @@ const ASSETS = [
   './conteudo/13-licenca-parental.md',
   './conteudo/14-burocracia.md',
   './conteudo/15-esterilizacao.md',
-  './conteudo/16-fontes.md'
+  './conteudo/16-fontes.md',
+  './conteudo/17-creche.md'
 ];
 
 // Os mesmos recursos como URLs completos, para comparar com o pedido.
