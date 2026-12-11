@@ -1,6 +1,24 @@
 apply plugin: 'com.android.application'
 
+// Chave de envio (upload key) para a Google Play. O ficheiro keystore.properties
+// e a .jks ficam fora do git (.gitignore); sem eles o build release sai sem assinatura.
+def keystorePropertiesFile = rootProject.file("keystore.properties")
+def keystoreProperties = new Properties()
+if (keystorePropertiesFile.exists()) {
+    keystorePropertiesFile.withInputStream { keystoreProperties.load(it) }
+}
+
 android {
+    signingConfigs {
+        if (keystorePropertiesFile.exists()) {
+            release {
+                storeFile rootProject.file(keystoreProperties['storeFile'])
+                storePassword keystoreProperties['storePassword']
+                keyAlias keystoreProperties['keyAlias']
+                keyPassword keystoreProperties['keyPassword']
+            }
+        }
+    }
     namespace = "pt.papayabebe.app"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
@@ -19,6 +37,9 @@ android {
     buildTypes {
         release {
             minifyEnabled false
+            if (keystorePropertiesFile.exists()) {
+                signingConfig signingConfigs.release
+            }
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
     }
