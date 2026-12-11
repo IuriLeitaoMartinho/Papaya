@@ -9,3 +9,5 @@ exclude:
   - package.json
   - package-lock.json
   - capacitor.config.json
+  - AGENTS.md
+  - CLAUDE.md

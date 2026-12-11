@@ -7,6 +7,12 @@ www/
 *.keystore
 keystore.properties
 
+# Documentos de trabalho (planos, revisões, handoffs): ficam só no disco
+plans/
+reviews/
+handoffs/
+.claude/
+
 # Sistema
 .DS_Store
 Thumbs.db
